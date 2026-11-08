@@ -15,7 +15,7 @@ To analyze air pollution levels across different Indian cities using Python.
 - Data visualization
 - Correlation analysis
 
-Data Quality Checks
+## Data Quality Checks
 
 The project includes a data quality report to improve data reliability.
 
@@ -24,7 +24,7 @@ The project includes a data quality report to improve data reliability.
 - Checks duplicate records.
 - Generates descriptive statistical summaries.
 
-Testing
+## Testing
 
 - Successfully executed the Python analysis script.
 - Generated pollution visualization charts.
