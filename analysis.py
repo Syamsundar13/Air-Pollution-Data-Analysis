@@ -58,3 +58,34 @@ print("\nStatistical Summary:")
 print(data.describe())
 
 print("\nData Quality Report completed!")
+# Monthly Pollution Analysis
+
+print("\n--- MONTHLY POLLUTION ANALYSIS ---")
+
+# Convert Date column into datetime format
+data["Date"] = pd.to_datetime(data["Date"])
+
+# Extract month and year
+data["Month"] = data["Date"].dt.to_period("M").astype(str)
+
+# Calculate monthly average pollution
+monthly_average = data.groupby("Month")[
+    ["PM2.5", "PM10", "NO2", "SO2", "CO"]
+].mean()
+
+print("\nMonthly Average Pollution:")
+print(monthly_average)
+
+# Create monthly PM2.5 chart
+monthly_average["PM2.5"].plot(
+    kind="bar",
+    title="Monthly Average PM2.5 Pollution"
+)
+
+plt.xlabel("Month")
+plt.ylabel("Average PM2.5")
+plt.tight_layout()
+plt.savefig("monthly_pollution_chart.png")
+plt.show()
+
+print("\nMonthly Analysis completed!")
