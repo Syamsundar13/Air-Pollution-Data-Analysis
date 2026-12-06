@@ -89,3 +89,17 @@ plt.savefig("monthly_pollution_chart.png")
 plt.show()
 
 print("\nMonthly Analysis completed!")
+# City-wise PM10 comparison chart
+
+print("\n--- CITY-WISE PM10 ANALYSIS ---")
+
+average["PM10"].plot(kind="bar", color="orange")
+
+plt.title("PM10 Pollution by City")
+plt.xlabel("City")
+plt.ylabel("Average PM10")
+plt.tight_layout()
+plt.savefig("pm10_city_comparison.png")
+plt.show()
+
+print("\nPM10 City Comparison completed!")
